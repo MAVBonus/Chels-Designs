@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chels Designs | Creative Art & Designs</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">Chels Designs</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Homepage Introduction -->
+    <section id="home" class="hero">
+
+        <h2>Welcome to Chels Designs!</h2>
+
+        <p>
+            Creative artwork, beautiful posters,
+            and fun stickers made with love.
+        </p>
+
+        <a href="#products" class="shop-button">
+            Explore Our Products
+        </a>
+
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+
+        <h2>Our Products</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <div class="product-image">🎨</div>
+                <h3>Canvas Art</h3>
+                <p>Unique artwork to brighten your space.</p>
+                <button class="add-to-cart">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🖼️</div>
+                <h3>Posters</h3>
+                <p>Beautiful designs for your walls.</p>
+                <button class="add-to-cart">
+                    Add to Cart 
+                </button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">✨</div>
+                <h3>Stickers</h3>
+                <p>Fun stickers for almost anything!</p>
+                <button class="add-to-cart">
+                    Add to Cart 
+                </button>
+            </div>
+         <div class="cart-status">
+        <h2>Your Shopping Cart</h2>
+        <p>Items in cart: <span id="cart-count">0</span></p>
+         </div>
+
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+
+        <h2>About Chels Designs</h2>
+
+        <p>
+            We create unique canvas artwork,
+            eye-catching posters, and fun stickers
+            you can put on just about anything!
+        </p>
+
+    </section>
+
+    
+<!-- CONTACT FORM -->
+
+<section id="contact" class="contact">
+
+    <h2>Contact Chels Designs</h2>
+
+    <p>
+        Have an idea for a custom design?
+        We would love to hear from you!
+    </p>
+
+    <form id="contact-form">
+
+        <label for="customer-name">Your Name</label>
+
+        <input
+            type="text"
+            id="customer-name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="customer-email">Email Address</label>
+
+        <input
+            type="email"
+            id="customer-email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="product-interest">
+            What are you interested in?
+        </label>
+
+        <select id="product-interest" required>
+            <option value="">Choose a product</option>
+            <option value="Canvas Art">Canvas Art</option>
+            <option value="Posters">Posters</option>
+            <option value="Stickers">Stickers</option>
+            <option value="Custom Artwork">Custom Artwork</option>
+        </select>
+
+        <label for="customer-message">Your Message</label>
+
+        <textarea
+            id="customer-message"
+            placeholder="Tell us about your idea..."
+            rows="5"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+    <p id="form-response"></p>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Chels Designs. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!-- PRODUCTS SECTION -->
+
+<section id="products" class="products">
+
+    <h2>Our Products</h2>
+
+    <div class="product-container">
+
+        <!-- Canvas Art -->
+        <div class="product-card">
+
+            <a href="images/canvas-art.jpg" target="_blank">
+                <img src="images/canvas-art.jpg"
+                     alt="Chels Designs Canvas Art">
+            </a>
+
+            <h3>Canvas Art</h3>
+
+            <p>Unique artwork to brighten your space.</p>
+
+            <button class="add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Posters -->
+        <div class="product-card">
+
+            <a href="images/posters.jpg" target="_blank">
+                <img src="images/posters.jpg"
+                     alt="Chels Designs Posters">
+            </a>
+
+            <h3>Posters</h3>
+
+            <p>Beautiful designs for your walls.</p>
+
+            <button class="add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Stickers -->
+        <div class="product-card">
+
+            <a href="images/stickers.jpg" target="_blank">
+                <img src="images/stickers.jpg"
+                     alt="Chels Designs Stickers">
+            </a>
+
+            <h3>Stickers</h3>
+
+            <p>Fun stickers for almost anything!</p>
+
+            <button class="add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <!-- Custom Artwork -->
+        <div class="product-card">
+
+            <a href="images/custom-artwork.jpg" target="_blank">
+                <img src="images/custom-artwork.jpg"
+                     alt="Chels Designs Custom Artwork">
+            </a>
+
+            <h3>Custom Artwork</h3>
+
+            <p>Artwork designed around your ideas.</p>
+
+            <button class="add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</section>

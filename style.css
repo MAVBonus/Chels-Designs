@@ -1,0 +1,319 @@
+/* GENERAL WEBSITE SETTINGS */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #444444;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: #FFB6C1;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #FFFFFF;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+/* HOMEPAGE INTRODUCTION */
+
+.hero {
+    background-color: #FFF0F5;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h2 {
+    color: #FFB6C1;
+    font-size: 38px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.shop-button {
+    background-color: #FFB6C1;
+    color: #FFFFFF;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* PRODUCTS */
+
+.products {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.products h2 {
+    color: #FFB6C1;
+    font-size: 32px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: #FFF0F5;
+    padding: 25px;
+    width: 220px;
+    border-radius: 15px;
+}
+
+.product-image {
+    font-size: 65px;
+}
+
+.product-card h3 {
+    color: #FFB6C1;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: #FFF0F5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #FFB6C1;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #FFB6C1;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE-FRIENDLY DESIGN */
+
+/* Mobile-friendly website layout */
+@media (max-width: 650px) {
+
+    header {
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .product-card img {
+        height: 220px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    #contact-form {
+        width: 90%;
+        box-sizing: border-box;
+    }
+}
+/* SHOPPING CART BUTTONS */
+
+.add-to-cart {
+    background-color: #FFB6C1;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.add-to-cart:hover {
+    background-color: #ff8fa3;
+}
+
+/* SHOPPING CART DISPLAY */
+
+.cart-status {
+    background-color: #FFF0F5;
+    text-align: center;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 15px;
+}
+
+.cart-status h2 {
+    color: #FFB6C1;
+}
+
+/* PRODUCT IMAGE GALLERY */
+
+.product-card {
+    background-color: #FFF0F5;
+    padding: 20px;
+    width: 220px;
+    border-radius: 15px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* PRODUCT PHOTOS */
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* IMAGE HOVER EFFECT */
+
+.product-card img:hover {
+    transform: scale(1.05);
+}
+
+/* PRODUCT CARD HOVER EFFECT */
+
+.product-card:hover {
+    box-shadow: 0 5px 18px
+    rgba(255, 182, 193, 0.5);
+}
+
+/* CONTACT FORM DESIGN */
+
+.contact {
+    background-color: #FFF0F5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #DB7093;
+    font-size: 32px;
+}
+
+/* FORM CONTAINER */
+
+#contact-form {
+    max-width: 500px;
+    margin: 30px auto;
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 15px
+    rgba(255, 182, 193, 0.3);
+}
+
+/* FORM LABELS */
+
+#contact-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #DB7093;
+}
+
+/* INPUT FIELDS */
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #FFB6C1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* INPUT FOCUS EFFECT */
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    outline: 2px solid #FFB6C1;
+}
+
+/* SUBMIT BUTTON */
+
+#contact-form button {
+    width: 100%;
+    margin-top: 20px;
+    background-color: #FFB6C1;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #DB7093;
+}
+
+/* FORM RESPONSE */
+
+#form-response {
+    color: #DB7093;
+    font-weight: bold;
+}
